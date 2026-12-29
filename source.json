@@ -1,0 +1,22 @@
+{
+  "name": "Brazil · Pullet placements",
+  "hosts": [
+    "www.ovoonline.com.br"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_pullet_placements",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_EGGS_PULLET_PLACEMENTS.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
